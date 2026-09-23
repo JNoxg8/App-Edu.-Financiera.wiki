@@ -10,7 +10,7 @@
 
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
-| [HU007](HU007) | Juan Pablo Garcia | Creación de HU en la Wiki, ajuste de framework en máquina para trabajar HU | Error al momento de crear proyecto Quarkus por estructura del proyecto. | Iniciar diseño del formulario de creación de perfil. |
+| [HU007](HU007) | Juan Pablo Garcia | Creación de HU en la Wiki, ajuste de framework en máquina para trabajar HU | Error al momento de crear proyecto Quarkus por estructura del proyecto. | Iniciar con la creacion de la pantalla de deudas. |
 | [HU009](HU009) | Kevin Estupinan Sotelo | Creación de HU en la Wiki, definición de modelo de datos para ingresos y gastos | Ninguno. | Implementar de registro de ingresos y gastos. |
 | [HU003](HU003) | Juan Sebastian Martinez |  |  |  |
 
