@@ -8,7 +8,7 @@
 
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
-| [HU007](HU007) | Juan Pablo Garcia |  |  |  |
+| [HU007](HU007) | Juan Pablo Garcia | Se corrigió la estructura del proyecto Quarkus y se implementó el módulo de deudas con su pantalla en Flutter. |  |  | Subir el proyecto al repositorio y abrir el Pull Request.
 | [HU009](HU009) | Kevin Estupinan Sotelo |  |  |  |
 | [HU003](HU003) | Juan Sebastian Martinez |  |  |  |
 
