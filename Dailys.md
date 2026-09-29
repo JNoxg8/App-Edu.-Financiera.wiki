@@ -1,5 +1,19 @@
 # Daily's Sprint 1
 
+**Daily 3. Fecha: 26/09/2026 - Hora: 20:00 p.m.**
+
+**Invitados:**
+
+**Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
+
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:---:|:---|:---|:---|:---|
+| [HU007](HU007) | Juan Pablo Garcia |  |  |  | 
+| [HU009](HU009) | Kevin Estupinan Sotelo |  |  |  |
+| [HU003](HU003) |  |  |  |  |
+
+---
+
 **Daily 2. Fecha: 23/09/2026 - Hora: 20:00 p.m.**
 
 **Invitados:**
