@@ -1,6 +1,6 @@
 # Daily's Sprint 1
 
-**Daily 3. Fecha: 28/09/2026 - Hora: 20:00 p.m.**
+**Daily 4. Fecha: 28/09/2026 - Hora: 20:00 p.m.**
 
 **Invitados:**
 
