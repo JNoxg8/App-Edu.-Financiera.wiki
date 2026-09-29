@@ -6,7 +6,7 @@
 
 **Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
 
-| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+| HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia |  |  |  | 
 | [HU009](HU009) | Kevin Estupinan Sotelo |  |  |  |
@@ -20,7 +20,7 @@
 
 **Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
 
-| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+| HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia | Pantalla de deudas en Flutter conectada al backend (registro, edición y abonos). HU007 terminada y probada en emulador y navegador. | Ninguno. El bloqueo de tráfico HTTP en Android se resolvió con la configuración de seguridad de red. | Iniciar la HU001: backend del perfil con nombre, moneda y nivel de conocimiento. | 
 | [HU009](HU009) | Kevin Estupinan Sotelo | Se dejo el front (flutter) conectado con el back. | Ninguno | Desarrollar el front ajustandolo al back. |
@@ -34,7 +34,7 @@
 
 **Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
 
-| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+| HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia | Se corrigió la estructura del proyecto Quarkus y se implementó el módulo de deudas con su pantalla en Flutter. | Ninguno | Subir el proyecto al repositorio y abrir el Pull Request. | 
 | [HU009](HU009) | Kevin Estupinan Sotelo | Registro de ingresos y gastos implementado en el backend. | Ninguno | Conectar el registro con la pantalla en Flutter. |
@@ -48,7 +48,7 @@
 
 **Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
 
-| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+| HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia | Creación de HU en la Wiki y montaje de la estructura del proyecto Quarkus: arquitectura hexagonal, dependencias y conexión a PostgreSQL. | Errores en la estructura de paquetes al crear el proyecto Quarkus. | Desarrollar el backend de la HU007 |
 | [HU009](HU009) | Kevin Estupinan Sotelo | Creación de HU en la Wiki, definición de modelo de datos para ingresos y gastos | Ninguno. | Implementar de registro de ingresos y gastos. |
