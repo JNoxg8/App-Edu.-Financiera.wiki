@@ -24,7 +24,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia |  |  |  | 
 | [HU009](HU009) | Kevin Estupinan Sotelo |  |  |  |
-| [HU003](HU003) | Juan Sebastian Martinez |  |  |  |
+| [HU003](HU003) | Juan Sebastian Martinez | - | - | - |
 
 ---
 
