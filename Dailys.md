@@ -10,7 +10,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia |  |  |  | 
 | [HU009](HU009) | Kevin Estupinan Sotelo |  |  |  |
-| [HU003](HU003) | Juan Sebastian Martinez |  |  |  |
+| [HU003](HU003) | Juan Sebastian Martinez | Se finalizó el CRUD de categorías y se implementó el backend de la meta de ahorro.  | Se presentaron dificultades con la configuración de la conexión a PostgreSQL y el puerto de la base de datos. | Integrar la meta de ahorro con Flutter y realizar pruebas. |
 
 ---
 
