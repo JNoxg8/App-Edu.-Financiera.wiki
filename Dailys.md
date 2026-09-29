@@ -24,7 +24,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia | Pantalla de deudas en Flutter conectada al backend (registro, edición y abonos). HU007 terminada y probada en emulador y navegador. | Ninguno. El bloqueo de tráfico HTTP en Android se resolvió con la configuración de seguridad de red. | Iniciar la HU001: backend del perfil con nombre, moneda y nivel de conocimiento. | 
 | [HU009](HU009) | Kevin Estupinan Sotelo | Se dejo el front (flutter) conectado con el back. | Ninguno | Desarrollar el front ajustandolo al back. |
-| [HU003](HU003) | Juan Sebastian Martinez | - | - | - |
+| [HU003](HU003) | Juan Sebastian Martinez | Se avanzó en la implementación del CRUD de categorías de transacciones, trabajando en su estructura y operaciones principales. | Ninguno. | Finalizar el CRUD de categorías y comenzar con la implementación de la meta de ahorro. |
 
 ---
 
