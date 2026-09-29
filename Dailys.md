@@ -9,7 +9,7 @@
 | HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia |  |  |  | 
-| [HU009](HU009) | Kevin Estupinan Sotelo |  |  |  |
+| [HU009](HU009) | Kevin Estupinan Sotelo | Se termina el desarrollo del front con flutter ajustado a al back |  | Ajustar los últimos detalles de pariedad entre el back y el front. |
 | [HU003](HU003) | Juan Sebastian Martinez | Se finalizó el CRUD de categorías y se implementó el backend para la creación de metas de ahorro en Quarkus, con validaciones y persistencia en PostgreSQL.  | Se presentaron dificultades con la configuración de la conexión a PostgreSQL y el puerto de la base de datos. | Integrar la meta de ahorro con Flutter y realizar pruebas. |
 
 ---
