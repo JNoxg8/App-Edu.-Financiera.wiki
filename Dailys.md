@@ -2,7 +2,6 @@
 
 **Daily 4. Fecha: 28/09/2026 - Hora: 20:00 p.m.**
 
-**Invitados:**
 
 **Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
 
@@ -16,7 +15,6 @@
 
 **Daily 3. Fecha: 26/09/2026 - Hora: 20:00 p.m.**
 
-**Invitados:**
 
 **Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
 
@@ -30,7 +28,6 @@
 
 **Daily 2. Fecha: 23/09/2026 - Hora: 20:00 p.m.**
 
-**Invitados:**
 
 **Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
 
@@ -44,7 +41,6 @@
 
 **Daily 1. Fecha: 21/09/2026 - Hora: 21:00 p.m.**
 
-**Invitados:**
 
 **Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
 
