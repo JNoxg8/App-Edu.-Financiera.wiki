@@ -9,7 +9,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia | Se trabajo el manejo simple de perfiles, se dejo completo un flujo de inicio de perfil basico solamente para comprobacion de datos en la persistencia. | Ninguno |  |
 | [HU009](HU009) | Kevin Estupinan Sotelo | Se realizan ultimos ajustes en pantalla de movimientos en el flutter, se corrigen funciones logicas que retornaban datos irelevantes y se borraron imports innecesarios, además se trabajaron pruebas de manejo de api para validacion de resultados. | Ninguno | Hacer la review y validacion de la historia de usuario. |
-| [HU003](HU003) | Juan Sebastian Martinez | Se finalizó la implementación del backend para la creación de metas de ahorro en Quarkus, incluyendo validaciones, persistencia en PostgreSQL y pruebas del endpoint. Los cambios fueron subidos al repositorio.| Ninguno |  |
+| [HU003](HU003) | Juan Sebastian Martinez | Se finalizó la implementación del backend para la creación de metas de ahorro en Quarkus, incluyendo validaciones, persistencia en PostgreSQL y pruebas del endpoint. Los cambios fueron subidos al repositorio.| Ninguno | Continuar con la integración de la meta de ahorro en Flutter y realizar las pruebas de integración. |
 
 
 **Daily 4. Fecha: 28/09/2026 - Hora: 20:00 p.m.**
