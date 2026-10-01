@@ -8,7 +8,7 @@
 | HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia | Se trabajo el manejo simple de perfiles, se dejo completo un flujo de inicio de perfil basico solamente para comprobacion de datos en la persistencia. | Ninguno |  |
-| [HU009](HU009) | Kevin Estupinan Sotelo | Se realizan ultimos ajustes en pantalla de movimientos en el flutter, se corrigen funciones logicas que retornaban datos irelevantes y se borraron imports innecesarios, además se trabajaron pruebas de manejo de api para validacion de resultados. | Ninguno |  |
+| [HU009](HU009) | Kevin Estupinan Sotelo | Se realizan ultimos ajustes en pantalla de movimientos en el flutter, se corrigen funciones logicas que retornaban datos irelevantes y se borraron imports innecesarios, además se trabajaron pruebas de manejo de api para validacion de resultados. | Ninguno | Hacer la review de la historia de usuario. |
 | [HU003](HU003) | Juan Sebastian Martinez | Se termino la integracion del backend con flutter y se validaron las funciones relacionadas al caso de uso| Ninguno |  |
 
 
