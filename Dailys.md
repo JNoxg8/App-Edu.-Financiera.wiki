@@ -1,5 +1,17 @@
 # Daily's Sprint 1
 
+**Daily 5. Fecha: 30/09/2026 - Hora: 20:00 p.m.**
+
+
+**Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
+
+| HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:---:|:---|:---|:---|:---|
+| [HU007](HU007) | Juan Pablo Garcia | Se trabajo el manejo simple de perfiles, se dejo completo un flujo de inicio de perfil basico solamente para comprobacion de datos en la persistencia. | Ninguno |  |
+| [HU009](HU009) | Kevin Estupinan Sotelo | Se realizan ultimos ajustes en pantalla de movimientos en el flutter, se corrigen funciones logicas que retornaban datos irelevantes y se borraron imports innecesarios | Ninguno |  |
+| [HU003](HU003) | Juan Sebastian Martinez | Se termino la integracion del backend con flutter y se validaron las funciones relacionadas al caso de uso| Ninguno |  |
+
+
 **Daily 4. Fecha: 28/09/2026 - Hora: 20:00 p.m.**
 
 
