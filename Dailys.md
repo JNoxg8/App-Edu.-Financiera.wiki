@@ -9,7 +9,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia | Se trabajo el manejo simple de perfiles, se dejo completo un flujo de inicio de perfil basico solamente para comprobacion de datos en la persistencia. | Ninguno |  |
 | [HU009](HU009) | Kevin Estupinan Sotelo | Se realizan ultimos ajustes en pantalla de movimientos en el flutter, se corrigen funciones logicas que retornaban datos irelevantes y se borraron imports innecesarios, además se trabajaron pruebas de manejo de api para validacion de resultados. | Ninguno | Hacer la review y validacion de la historia de usuario. |
-| [HU003](HU003) | Juan Sebastian Martinez | Se termino la integracion del backend con flutter y se validaron las funciones relacionadas al caso de uso| Ninguno |  |
+| [HU003](HU003) | Juan Sebastian Martinez | Se finalizó la implementación del backend para la creación de metas de ahorro en Quarkus, incluyendo validaciones, persistencia en PostgreSQL y pruebas del endpoint. Los cambios fueron subidos al repositorio.| Ninguno |  |
 
 
 **Daily 4. Fecha: 28/09/2026 - Hora: 20:00 p.m.**
@@ -21,7 +21,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia | Backend de la HU001 implementado: creación y consulta del perfil, validación de campos obligatorios y pruebas. | El criterio "habilitar módulos educativos del nivel" depende de un módulo que aún no existe; se deja preparado guardando el nivel. | Desarrollar en Flutter el formulario de creación de perfil y la navegación principal de la app. | 
 | [HU009](HU009) | Kevin Estupinan Sotelo | Se termina el desarrollo del front con flutter ajustado a al back | Ninguno | Ajustar los últimos detalles de pariedad entre el back y el front y hacer pruebas. |
-| [HU003](HU003) | Juan Sebastian Martinez | Se finalizó el CRUD de categorías y se implementó el backend para la creación de metas de ahorro en Quarkus, con validaciones y persistencia en PostgreSQL.  | Se presentaron dificultades con la configuración de la conexión a PostgreSQL y el puerto de la base de datos. | Integrar la meta de ahorro con Flutter y realizar pruebas. |
+| [HU003](HU003) | Juan Sebastian Martinez | Se finalizó el CRUD de categorías y se comenzó con la implementación del backend para la creación de metas de ahorro en Quarkus.  | Ninguno | Finalizar la implementación de la meta de ahorro y comenzar el frontend con Flutter . |
 
 ---
 
