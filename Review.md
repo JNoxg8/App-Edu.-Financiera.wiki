@@ -53,8 +53,8 @@ El objetivo principal del Sprint 1 fue construir la base técnica de la aplicaci
 
 | **Historia de Usuario** | **Desarrollador** | **Demostración** |
 |---|---|---|
-| [HU007](enlace-a-tu-HU) | Juan Pablo Garcia | HU001 y HU007]https://drive.google.com/file/d/1mKZ2GMjipi1JigVg5jx87E_LfG05RXhn/view?usp=drive_link |
-| [HU009](HU009) | Kevin Estupiñan| [|
+| [HU007](HU009) | Juan Pablo Garcia | https://drive.google.com/file/d/1mKZ2GMjipi1JigVg5jx87E_LfG05RXhn/view?usp=sharing |
+| [HU009](HU009) | Kevin Estupiñan| https://drive.google.com/file/d/1R3JQ_S5PNwF7QXjr9-_ZrHPsR5s0quV-/view?usp=sharing |
 | [HU003](HU003) | Juan Sebastian Martinez | https://github.com/user-attachments/assets/a2ae0268-ae18-443b-9af0-37fa488bb662 |
 
 > Los flujos de deudas y perfil fueron probados en el emulador de Android y en navegador (Chrome), y los endpoints del backend desde Swagger UI. La creación de metas de ahorro se verificó con pruebas del endpoint y revisión de la persistencia en PostgreSQL.
