@@ -60,6 +60,24 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ¿Qué hicimos bien? | ¿Qué hicimos mal? | ¿Qué aprendimos? | ¿Qué deberíamos cambiar? |
 |---|---|---|---|
 | **Juan:** Se implementó la HU003 en Quarkus, con validaciones, persistencia en PostgreSQL y pruebas del endpoint. | **Juan:** Se presentaron dificultades con la configuración de PostgreSQL y su puerto. | **Juan:** Aprendí a implementar una HU utilizando capas, validaciones y persistencia en Quarkus. | **Juan:** Verificar la configuración de la base de datos antes de iniciar el desarrollo. |
