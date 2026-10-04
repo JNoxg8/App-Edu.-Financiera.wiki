@@ -4,8 +4,8 @@
 
 | Campo | Detalle |
 |---|---|
-| **Fecha** |  |
-| **Hora** |  |
+| **Fecha** | 03/10/2026 |
+| **Hora** | 20:00 |
 | **Participantes** | Developers: Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez<br>Invitados: N.A. |
 
 ## Objetivo del Sprint
