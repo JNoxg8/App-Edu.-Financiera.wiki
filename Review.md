@@ -47,8 +47,6 @@ El objetivo principal del Sprint 1 fue construir la base técnica de la aplicaci
 - Barra de navegación inferior entre los módulos de Deudas y Perfil
 - Pantalla de movimientos (ingresos y gastos) conectada con el backend, con corrección de funciones lógicas y limpieza de imports innecesarios
 - Integración con el backend y mensajes de error tomados de las respuestas del servidor
-- Configuración de Android para la conexión con el backend local (permiso de internet y seguridad de red)
-- Pruebas automatizadas de los servicios, del manejo de la API y del formulario de perfil
 - 
 
 ## Demostración
