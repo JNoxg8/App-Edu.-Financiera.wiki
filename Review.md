@@ -53,7 +53,11 @@ El objetivo principal del Sprint 1 fue construir la base técnica de la aplicaci
 
 ## Demostración
 
-[Video Demostración Sprint 1]()
+| **Historia de Usuario** | **Desarrollador** | **Demostración** |
+|---|---|---|
+| [HU007](HU007) | Juan Pablo Garcia | [ |
+| [HU009](HU009) | Kevin Estupiñan| [|
+| [HU003](HU003) | Juan Sebastian Martinez | https://github.com/user-attachments/assets/a2ae0268-ae18-443b-9af0-37fa488bb662 |
 
 > Los flujos de deudas y perfil fueron probados en el emulador de Android y en navegador (Chrome), y los endpoints del backend desde Swagger UI. La creación de metas de ahorro se verificó con pruebas del endpoint y revisión de la persistencia en PostgreSQL.
 
@@ -74,15 +78,3 @@ El objetivo principal del Sprint 1 fue construir la base técnica de la aplicaci
 - Definir el módulo educativo que habilitará el contenido según el nivel de conocimiento registrado en HU001
 - Implementar el registro e inicio de sesión (RQ-01 y RQ-02), que hoy se reemplaza por un usuario fijo
 -
-
-
-
-## Demostración
-
-| **Historia de Usuario** | **Desarrollador** | **Demostración** |
-|---|---|---|
-| [HU007](HU007) | Juan Pablo Garcia | [ |
-| [HU009](HU009) | Kevin Estupiñan| [|
-| [HU003](HU003) | Juan Sebastian Martinez | https://github.com/user-attachments/assets/a2ae0268-ae18-443b-9af0-37fa488bb662 |
-
-
