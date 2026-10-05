@@ -47,7 +47,7 @@
 |---|---|
 |   |   |
 |   |   |
-|   |   |
-|   |   |
+| Kevin David Estupiñan  | Realizar pruebas de integración entre Flutter y el backend desde las primeras etapas del desarrollo.  |
+| Kevin David Estupiñan   | Definir y validar previamente la estructura de las respuestas del backend para reducir los ajustes necesarios durante la integración.  |
 | Juan Sebastian Martinez | Realizar la integración entre backend y Flutter de manera progresiva, para detectar errores de comunicación entre ambos componentes antes de finalizar el sprint. |
 | Juan Sebastian Martinez | Verificar la configuración de la base de datos y sus variables de entorno antes de iniciar la implementación para evitar bloqueos durante las pruebas. |
