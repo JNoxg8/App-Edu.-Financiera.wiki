@@ -7,7 +7,7 @@
 
 | HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
-| [HU001](HU001) | Juan Pablo Garcia | HU001 terminada en Flutter: pantalla de arranque que verifica si existe el perfil, formulario de creación con validación de nombre, moneda y nivel, pestaña de perfil y barra de navegación principal. Pruebas del servicio y del formulario. | Ninguno | Subir el progeso al repositorio y verificar con los otros developers para hacer pull request. |
+| [HU001](HU001) | Juan Pablo Garcia | HU001 terminada en Flutter: pantalla de arranque que verifica si existe el perfil, formulario de creación con validación de nombre, moneda y nivel, pestaña de perfil y barra de navegación principal. Pruebas del servicio y del formulario. | Ninguno | Subir el progeso al repositorio y verificar con los otros developers para hacer pull request y organizar el sprint 2. |
 | [HU009](HU009) | Kevin Estupinan Sotelo | Se realizan ultimos ajustes en pantalla de movimientos en el flutter, se corrigen funciones logicas que retornaban datos irelevantes y se borraron imports innecesarios, además se trabajaron pruebas de manejo de api para validacion de resultados. | Ninguno | Hacer la review y validacion de la historia de usuario. |
 | [HU003](HU003) | Juan Sebastian Martinez | Se realizaron las pruebas del endpoint de creación de metas de ahorro y se verificó la persistencia de la información en PostgreSQL. Los cambios fueron subidos al repositorio.| Ninguno | Continuar con la integración de la meta de ahorro en Flutter y realizar las pruebas de integración. |
 
