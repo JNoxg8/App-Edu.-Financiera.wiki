@@ -7,7 +7,7 @@
 
 | HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
-| [HU007](HU007) | Juan Pablo Garcia | HU001 terminada en Flutter: pantalla de arranque que verifica si existe el perfil, formulario de creación con validación de nombre, moneda y nivel, pestaña de perfil y barra de navegación principal. Pruebas del servicio y del formulario. | Ninguno | Subir el progeso al repositorio y verificar con los otros developers para hacer pull request. |
+| [HU001](HU001) | Juan Pablo Garcia | HU001 terminada en Flutter: pantalla de arranque que verifica si existe el perfil, formulario de creación con validación de nombre, moneda y nivel, pestaña de perfil y barra de navegación principal. Pruebas del servicio y del formulario. | Ninguno | Subir el progeso al repositorio y verificar con los otros developers para hacer pull request. |
 | [HU009](HU009) | Kevin Estupinan Sotelo | Se realizan ultimos ajustes en pantalla de movimientos en el flutter, se corrigen funciones logicas que retornaban datos irelevantes y se borraron imports innecesarios, además se trabajaron pruebas de manejo de api para validacion de resultados. | Ninguno | Hacer la review y validacion de la historia de usuario. |
 | [HU003](HU003) | Juan Sebastian Martinez | Se realizaron las pruebas del endpoint de creación de metas de ahorro y se verificó la persistencia de la información en PostgreSQL. Los cambios fueron subidos al repositorio.| Ninguno | Continuar con la integración de la meta de ahorro en Flutter y realizar las pruebas de integración. |
 
@@ -19,7 +19,7 @@
 
 | HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
-| [HU007](HU007) | Juan Pablo Garcia | Backend de la HU001 implementado: creación y consulta del perfil, validación de campos obligatorios y pruebas. | El criterio "habilitar módulos educativos del nivel" depende de un módulo que aún no existe; se deja preparado guardando el nivel. | Desarrollar en Flutter el formulario de creación de perfil y la navegación principal de la app. | 
+| [HU001](HU001) | Juan Pablo Garcia | Backend de la HU001 implementado: creación y consulta del perfil, validación de campos obligatorios y pruebas. | El criterio "habilitar módulos educativos del nivel" depende de un módulo que aún no existe; se deja preparado guardando el nivel. | Desarrollar en Flutter el formulario de creación de perfil y la navegación principal de la app. | 
 | [HU009](HU009) | Kevin Estupinan Sotelo | Se termina el desarrollo del front con flutter ajustado a al back | Ninguno | Ajustar los últimos detalles de pariedad entre el back y el front y hacer pruebas. |
 | [HU003](HU003) | Juan Sebastian Martinez | Se finalizó la implementación del backend para la creación de metas de ahorro en Quarkus, incluyendo validaciones y persistencia en PostgreSQL.  | Ninguno | Realizar las pruebas del endpoint y preparar los cambios para subirlos al repositorio. |
 
