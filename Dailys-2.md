@@ -6,6 +6,6 @@
 
 | HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
-| [HU007](HU007) | Juan Pablo Garcia |  |  |  |
+| [HU011](HU011) | Juan Pablo Garcia |  |  |  |
 | [HU009](HU009) | Kevin Estupinan Sotelo |  |  |  |
 | [HU003](HU003) | Juan Sebastian Martinez |  |  |  |
