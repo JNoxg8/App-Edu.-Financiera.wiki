@@ -18,4 +18,4 @@
   - [Review](Review)
 - Sprint #2
   - [Backlog](Sprint-2)
-  - [Daily's 2](Dailys)
+  - [Daily's](Dailys-2)
