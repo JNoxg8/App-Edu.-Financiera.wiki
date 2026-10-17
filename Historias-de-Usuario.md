@@ -22,5 +22,5 @@
 | [HU020](HU020) | Modificar meta de ahorro | S | Media | Juan Pablo Garcia |
 | [HU021](HU021) | Eliminar meta de ahorro | S | Media | Kevin Estupinan Sotelo |
 | [HU022](HU022) | Modificar deuda | M | Media | Juan Sebastian Martinez |
-| [HU023](HU023) | Eliminar deuda | S | Media | Juan Pablo Garcia |
+| [HU023](HU023) | Reporte mensual de gastos vs presupuesto | S | Media | Kevin Estupinan Sotelo |
 | [HU024](HU024) | Modificar presupuesto mensual | S | Baja | Kevin Estupinan Sotelo |
