@@ -8,4 +8,4 @@
 |:---:|:---|:---|:---|:---|
 | [HU011](HU011) | Juan Pablo Garcia |  |  |  |
 | [HU023](HU023) | Kevin Estupinan Sotelo |  |  |  |
-| [HU003](HU003) | Juan Sebastian Martinez | Se finalizó la integración de la creación de metas de ahorro con Flutter, conectando la interfaz con el backend en Quarkus. Se realizaron pruebas para verificar el envío de datos y la persistencia de la información en PostgreSQL. |  | Verificar el funcionamiento general de la HU003 y continuar con la HU008, iniciando el análisis de la estructura de ingresos, gastos y categorías para implementar el historial de movimientos. | 
+| [HU003](HU003) | Juan Sebastian Martinez | Se finalizó la integración de la creación de metas de ahorro con Flutter, conectando la interfaz con el backend en Quarkus. Se realizaron pruebas para verificar el envío de datos y la persistencia de la información en PostgreSQL. | Ninguno  | Verificar el funcionamiento general de la HU003 y continuar con la HU008, iniciando el análisis de la estructura de ingresos, gastos y categorías para implementar el historial de movimientos. | 
