@@ -18,7 +18,7 @@ El backlog está ordenado por prioridad: las historias de la parte superior son 
 | [HU020](HU020) | Modificar meta de ahorro | S · 3 | Media | | | | Juan Pablo Garcia |
 | [HU021](HU021) | Eliminar meta de ahorro | S · 3 | Media | | | | Kevin Estupinan Sotelo |
 | [HU022](HU022) | Modificar deuda | M · 5 | Media | | | | Juan Sebastian Martinez |
-| [HU023](HU023) | Eliminar deuda | S · 3 | Media | | | | Juan Pablo Garcia |
+| [HU023](HU023) | Reporte mensual de gastos vs presupuesto | S · 3 | Media | | | | Juan Pablo Garcia |
 | [HU014](HU014) | Cuestionario de evaluación por módulo | M · 5 | Media | | | | Juan Pablo Garcia |
 | [HU006](HU006) | Niveles progresivos de aprendizaje | M · 5 | Media | | | | Juan Sebastian Martinez |
 | [HU002](HU002) | Consultar progreso educativo | M · 5 | Media | | | | Kevin Estupinan Sotelo |
