@@ -3,7 +3,7 @@
 | Código | Historia de Usuario | PHU* | Prioridad | Responsable | Estado |
 |:------:|---------------------|:----:|:---------:|-------------|:------:|
 | [HU011](HU011) | Presupuesto Mensual |  | Alta | Juan Pablo Garcia | Finalizada |
-| [HU009](HU009) |  |  | Alta | Kevin Estupinan Sotelo | Finalizada |
+| [HU023](HU023) | Reporte mensual de gastos vs presupuesto  |  | Alta | Kevin Estupinan Sotelo | Finalizada |
 | [HU003](HU003) | Crear meta de ahorro | M · 5 | Alta | Juan Sebastian Martinez | 🔄 En Proceso |
 
 ---
