@@ -8,7 +8,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU011](HU011) | Juan Pablo Garcia | Se hizo pullrequest de la rama correspondiente de Juan Martinez a develop, se verifica que las HU desorrolladas funcionen correctamente | Ninguno | Iniciar backend de la HU011 |
 | [HU023](HU023) | Kevin Estupinan Sotelo |  |  |  |
-| [HU008](HU008) | Juan Sebastian Martinez |  | 
+| [HU008](HU008) | Juan Sebastian Martinez | Se inició el desarrollo del backend de la HU008 en Quarkus. Se revisó la estructura existente del proyecto y se comenzó a definir la lógica para consultar el historial de movimientos, considerando los ingresos, gastos y categorías. | Es necesario revisar y adaptar las consultas existentes para permitir combinar los filtros por fecha, tipo y categoría. | Continuar con la implementación del modelo de consulta, el servicio y el endpoint REST para listar los movimientos ordenados del más reciente al más antiguo. | 
 
 
 **Daily 1. Fecha: 17/10/2026 - Hora: 20:00 p.m.**
