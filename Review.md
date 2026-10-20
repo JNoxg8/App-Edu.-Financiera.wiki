@@ -16,10 +16,12 @@ El objetivo principal del Sprint 1 fue construir la base técnica de la aplicaci
 
 | Código | Nombre de la Historia | Estado | Responsable | Descripción del Entregable |
 |---|---|---|---|---|
-| HU007 | Registro y seguimiento de deudas activas | Completada ✓ | Juan Pablo | Registro, edición y eliminación de deudas con cálculo automático de cuota mensual, intereses y saldo pendiente; registro de abonos con validación de reglas de negocio. Backend y pantalla en Flutter. |
-| HU001 | Crear perfil | Completada ✓ | Juan Pablo | Creación del perfil con nombre, moneda de preferencia (COP, USD, EUR) y nivel de conocimiento financiero. El formulario solo se muestra la primera vez que el usuario ingresa a la aplicación. Backend y pantalla en Flutter. |
-| HU009 | Registro de ingresos y gastos |  | Kevin | Registro de ingresos y gastos implementado en el backend y conectado con la pantalla de movimientos en Flutter, con pruebas del manejo de la API. |
-| HU003 | Crear meta de ahorro | En progreso | Juan Sebastian | Backend de creación de metas de ahorro en Quarkus (modelo, repositorio, DTO y servicio con validaciones) con persistencia en PostgreSQL y pruebas del endpoint. Pendiente la integración en Flutter. |
+| HU007 | Registrar deudas activas | Completada ✓ | Juan Pablo Garcia | Registro, edición y eliminación de deudas con cálculo automático de cuota mensual, intereses y saldo pendiente; registro de abonos con validación de reglas de negocio. Backend y pantalla en Flutter. |
+| HU001 | Crear perfil | Completada ✓ | Juan Pablo Garcia | Creación del perfil con nombre, moneda de preferencia (COP, USD, EUR) y nivel de conocimiento financiero. El formulario solo se muestra la primera vez que el usuario ingresa a la aplicación. Backend y pantalla en Flutter. |
+| HU009 | Registrar ingresos y gastos | Completada ✓ | Kevin Estupinan Sotelo | Registro de ingresos y gastos implementado en el backend y conectado con la pantalla de movimientos en Flutter, con pruebas del manejo de la API. |
+| HU003 | Crear meta de ahorro | En progreso | Juan Sebastian Martinez | Backend de creación de metas de ahorro en Quarkus (modelo, repositorio, DTO y servicio con validaciones) con persistencia en PostgreSQL y pruebas del endpoint. Pendiente la integración en Flutter. |
+
+> **Nota:** en HU007 se adelantaron la edición y la eliminación de deudas, que corresponden a [HU022](HU022) y [HU023](HU023). Ambas historias se validarán formalmente contra sus criterios de aceptación cuando se planifiquen en un sprint.
 
 ## Resumen de Avances Técnicos
 
@@ -36,7 +38,6 @@ El objetivo principal del Sprint 1 fue construir la base técnica de la aplicaci
 - Documentación de la API con OpenAPI y Swagger UI.
 - Pruebas automatizadas unitarias, con simulación de dependencias (mocks) y de integración con base de datos H2 en memoria.
 - Pruebas del endpoint de creación de metas de ahorro y verificación de la persistencia en PostgreSQL.
-- 
 
 ### Frontend (Flutter – Dart)
 
@@ -47,14 +48,13 @@ El objetivo principal del Sprint 1 fue construir la base técnica de la aplicaci
 - Barra de navegación inferior entre los módulos de Deudas y Perfil
 - Pantalla de movimientos (ingresos y gastos) conectada con el backend, con corrección de funciones lógicas y limpieza de imports innecesarios
 - Integración con el backend y mensajes de error tomados de las respuestas del servidor
-- 
 
 ## Demostración
 
 | **Historia de Usuario** | **Desarrollador** | **Demostración** |
 |---|---|---|
-| [HU007](HU009) | Juan Pablo Garcia | https://drive.google.com/file/d/1mKZ2GMjipi1JigVg5jx87E_LfG05RXhn/view?usp=sharing |
-| [HU009](HU009) | Kevin Estupiñan| https://drive.google.com/file/d/1R3JQ_S5PNwF7QXjr9-_ZrHPsR5s0quV-/view?usp=sharing |
+| [HU007](HU007) | Juan Pablo Garcia | https://drive.google.com/file/d/1mKZ2GMjipi1JigVg5jx87E_LfG05RXhn/view?usp=sharing |
+| [HU009](HU009) | Kevin Estupinan Sotelo | https://drive.google.com/file/d/1R3JQ_S5PNwF7QXjr9-_ZrHPsR5s0quV-/view?usp=sharing |
 | [HU003](HU003) | Juan Sebastian Martinez | https://github.com/user-attachments/assets/a2ae0268-ae18-443b-9af0-37fa488bb662 |
 
 > Los flujos de deudas y perfil fueron probados en el emulador de Android y en navegador (Chrome), y los endpoints del backend desde Swagger UI. La creación de metas de ahorro se verificó con pruebas del endpoint y revisión de la persistencia en PostgreSQL.
@@ -65,7 +65,7 @@ El objetivo principal del Sprint 1 fue construir la base técnica de la aplicaci
 |---|---|
 | Historias planificadas | 4 |
 | Historias completadas | 3 |
-| Porcentaje de cumplimiento | 80% |
+| Porcentaje de cumplimiento | 75% |
 
 ## Acciones para el Próximo Sprint
 

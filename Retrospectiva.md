@@ -45,9 +45,9 @@
 
 | Desarrollador | Anotación |
 |---|---|
-|   |   |
-|   |   |
-| Kevin David Estupiñan  | Realizar pruebas de integración entre Flutter y el backend desde las primeras etapas del desarrollo.  |
-| Kevin David Estupiñan   | Definir y validar previamente la estructura de las respuestas del backend para reducir los ajustes necesarios durante la integración.  |
+| Juan Pablo Garcia | Subir los avances al repositorio de forma continua durante el sprint, usando ramas feature y Pull Requests hacia develop, para que el equipo pueda revisar e integrar los cambios a tiempo. |
+| Juan Pablo Garcia | Definir y validar la estructura del proyecto (paquetes y plantilla del profesor) antes de empezar a programar, para no tener que reorganizar código ya desarrollado. |
+| Kevin Estupinan Sotelo | Realizar pruebas de integración entre Flutter y el backend desde las primeras etapas del desarrollo.  |
+| Kevin Estupinan Sotelo | Definir y validar previamente la estructura de las respuestas del backend para reducir los ajustes necesarios durante la integración.  |
 | Juan Sebastian Martinez | Realizar la integración entre backend y Flutter de manera progresiva, para detectar errores de comunicación entre ambos componentes antes de finalizar el sprint. |
 | Juan Sebastian Martinez | Verificar la configuración de la base de datos y sus variables de entorno antes de iniciar la implementación para evitar bloqueos durante las pruebas. |

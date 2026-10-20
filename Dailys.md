@@ -60,4 +60,4 @@
 |:---:|:---|:---|:---|:---|
 | [HU007](HU007) | Juan Pablo Garcia | Creación de HU en la Wiki y montaje de la estructura del proyecto Quarkus: arquitectura hexagonal, dependencias y conexión a PostgreSQL. | Errores en la estructura de paquetes al crear el proyecto Quarkus. | Desarrollar el backend de la HU007 |
 | [HU009](HU009) | Kevin Estupinan Sotelo | Creación de HU en la Wiki, definición de modelo de datos para ingresos y gastos | Ninguno. | Implementar de registro de ingresos y gastos. |
-| [HU003](HU003) | Juan Sebastian Martinez |  |  |  |
+| [HU003](HU003) | Juan Sebastian Martinez | Sin avance reportado en esta daily. | Ninguno reportado. | Iniciar el análisis de la HU003 y definir la estructura necesaria para la creación de metas de ahorro en el backend. |

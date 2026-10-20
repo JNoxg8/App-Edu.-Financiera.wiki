@@ -1,4 +1,4 @@
-| Código | Nombre | PU | Prioridad | Responsable |
+| Código | Nombre | PHU | Prioridad | Responsable |
 |--------|--------|----|-----------|-------------|
 | [HU001](HU001) | Crear perfil | S | Alta | Juan Pablo Garcia |
 | [HU002](HU002) | Consultar progreso educativo | M | Media | Kevin Estupinan Sotelo |
@@ -7,7 +7,7 @@
 | [HU005](HU005) | Catálogo de contenido educativo | M | Alta | Kevin Estupinan Sotelo |
 | [HU006](HU006) | Niveles progresivos de aprendizaje | M | Media | Juan Sebastian Martinez |
 | [HU007](HU007) | Registrar deudas activas | M | Alta | Juan Pablo Garcia |
-| [HU008](HU008) | Historial de movimientos | M | Media | Juan Pablo Garcia |
+| [HU008](HU008) | Historial de movimientos | M | Media | Juan Sebastian Martinez |
 | [HU009](HU009) | Registrar ingresos y gastos | M | Alta | Kevin Estupinan Sotelo |
 | [HU010](HU010) | Calculadoras financieras | L | Media | Juan Sebastian Martinez |
 | [HU011](HU011) | Presupuesto mensual | S | Alta | Juan Pablo Garcia |
@@ -22,5 +22,6 @@
 | [HU020](HU020) | Modificar meta de ahorro | S | Media | Juan Pablo Garcia |
 | [HU021](HU021) | Eliminar meta de ahorro | S | Media | Kevin Estupinan Sotelo |
 | [HU022](HU022) | Modificar deuda | M | Media | Juan Sebastian Martinez |
-| [HU023](HU023) | Reporte mensual de gastos vs presupuesto | S | Media | Kevin Estupinan Sotelo |
+| [HU023](HU023) | Eliminar deuda | S | Media | Juan Pablo Garcia |
 | [HU024](HU024) | Modificar presupuesto mensual | S | Baja | Kevin Estupinan Sotelo |
+| [HU025](HU025) | Reporte mensual de gastos vs presupuesto | S | Alta | Kevin Estupinan Sotelo |
