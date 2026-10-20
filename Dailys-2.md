@@ -6,7 +6,7 @@
 
 | HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
-| [HU011](HU011) | Juan Pablo Garcia |  |
+| [HU011](HU011) | Juan Pablo Garcia | Se hizo pullrequest de la rama correspondiente de Juan Martinez, se verifica que las HU desorrolladas funcionen correctamente | Ninguno | Iniciar backend de la HU011 |
 | [HU023](HU023) | Kevin Estupinan Sotelo |  |  |  |
 | [HU003](HU003) | Juan Sebastian Martinez |  | 
 
