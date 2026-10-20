@@ -8,7 +8,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU011](HU011) | Juan Pablo Garcia | Se hizo pullrequest de la rama correspondiente de Juan Martinez a develop, se verifica que las HU desorrolladas funcionen correctamente | Ninguno | Iniciar backend de la HU011 |
 | [HU023](HU023) | Kevin Estupinan Sotelo |  |  |  |
-| [HU003](HU003) | Juan Sebastian Martinez |  | 
+| [HU008](HU008) | Juan Sebastian Martinez |  | 
 
 
 **Daily 1. Fecha: 17/10/2026 - Hora: 20:00 p.m.**
