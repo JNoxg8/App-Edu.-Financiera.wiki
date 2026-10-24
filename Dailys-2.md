@@ -8,7 +8,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU011](HU011) | Juan Pablo Garcia |  | | |
 | [HU025](HU025) | Kevin Estupinan Sotelo |  | |
-| [HU008](HU008) | Juan Sebastian Martinez | Se revisó el backend integrado mediante IntelliJ y Swagger, verificando el funcionamiento de los endpoints existentes relacionados con movimientos y categorías. Se confirmó que el backend ya estaba implementado y que el frontend de Flutter de la HU008 funciona correctamente. | No se presentan bloqueantes. El frontend y los recursos del backend revisados funcionan correctamente. | Documentar los avances realizados en la HU008 y mantener el proyecto preparado para continuar con las siguientes actividades del equipo. | 
+| [HU008](HU008) | Juan Sebastian Martinez | Se finalizó el desarrollo del frontend en Flutter para el historial de movimientos y se confirmó su funcionamiento con los recursos existentes del backend. Se consolidaron los avances de la historia de usuario. | No se presentan bloqueantes. El frontend y los recursos del backend revisados funcionan correctamente. | Documentar los avances realizados en la HU008 y mantener el proyecto preparado para continuar con las siguientes actividades del equipo. | 
 
 
 **Daily 2. Fecha: 19/10/2026 - Hora: 20:00 p.m.**
