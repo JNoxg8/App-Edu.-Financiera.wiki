@@ -18,8 +18,8 @@
 |---|---|---|---|---|
 | HU00 | |  | Juan Pablo Garcia |  |
 | HU00 |  |  | Juan Pablo Garcia |  |
-| HU00 | |  |  | R |
-| HU00 | |  |  |  |
+| HU00 | |  | Kevin Estupinan Sotelo |  |
+| HU00 | |  | Juan Sebastian Martinez |  |
 
 > **Nota:** 
 
