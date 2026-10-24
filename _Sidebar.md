@@ -19,5 +19,5 @@
 - Sprint #2
   - [Backlog](Sprint-2)
   - [Daily's](Dailys-2)
-  - [Retrospectiva](Retrospectiva)
-  - [Review](Review)
+  - [Retrospectiva](Retrospectiva-2)
+  - [Review](Review-2)
