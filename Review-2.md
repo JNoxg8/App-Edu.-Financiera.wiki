@@ -19,7 +19,7 @@
 | HU00 | |  | Juan Pablo Garcia |  |
 | HU00 |  |  | Juan Pablo Garcia |  |
 | HU00 | |  | Kevin Estupinan Sotelo |  |
-| [HU008](HU008)| Historial de movimientos |Completada ✓ | Juan Sebastian Martinez | Frontend desarrollado en Flutter para consultar y filtrar el historial de movimientos, integrado con los recursos existentes del backend. |
+| [HU008](HU008)| Historial de movimientos |Completada ✓| Juan Sebastian Martinez | Frontend desarrollado en Flutter para consultar y filtrar el historial de movimientos, integrado con los recursos existentes del backend. |
 
 > **Nota:** El backend de movimientos ya existía en el proyecto integrado. El trabajo correspondiente a HU008 se centró en el frontend de Flutter y en comprobar su funcionamiento.
 
