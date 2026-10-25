@@ -19,7 +19,7 @@
 | HU00 | |  | Juan Pablo Garcia |  |
 | HU00 |  |  | Juan Pablo Garcia |  |
 | HU00 | |  | Kevin Estupinan Sotelo |  |
-| [HU003](HU003)| Historial de movimientos |Completada ✓| Juan Sebastian Martinez | Se completó el frontend en Flutter para la creación de metas de ahorro, permitiendo registrar la información de la meta e integrándose con el backend existente para guardar los datos. |
+| [HU003](HU003)| Crear meta de ahorro |Completada ✓| Juan Sebastian Martinez | Se completó el frontend en Flutter para la creación de metas de ahorro, permitiendo registrar la información de la meta e integrándose con el backend existente para guardar los datos. |
 | [HU008](HU008)| Historial de movimientos |Completada ✓| Juan Sebastian Martinez | Frontend desarrollado en Flutter para consultar y filtrar el historial de movimientos, integrado con los recursos existentes del backend. |
 
 > **Nota:** El backend de movimientos ya existía en el proyecto integrado. El trabajo correspondiente a HU008 se centró en el frontend de Flutter y en comprobar su funcionamiento.
