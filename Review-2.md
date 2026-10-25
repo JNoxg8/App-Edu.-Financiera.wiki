@@ -33,7 +33,10 @@
 
 
 ### Frontend (Flutter – Dart)
-Se desarrolló el frontend correspondiente a la HU008, Historial de movimientos.
+- Se desarrolló el frontend correspondiente a la HU008, Historial de movimientos.
+- Integración del historial con los recursos existentes del backend.
+- Verificación del funcionamiento de la consulta y visualización de movimientos.
+- Comprobación del funcionamiento de la interfaz y los filtros contemplados en la historia de usuario.
 
 
 
@@ -43,7 +46,7 @@ Se desarrolló el frontend correspondiente a la HU008, Historial de movimientos.
 |---|---|---|
 | [HU00](HU00) | Juan Pablo Garcia | |
 | [HU00](HU00) | Kevin Estupinan Sotelo |  |
-| [HU00](HU00) | Juan Sebastian Martinez |  |
+| [HU008](HU008) | Juan Sebastian Martinez |  |
 
 > 
 
@@ -51,7 +54,7 @@ Se desarrolló el frontend correspondiente a la HU008, Historial de movimientos.
 
 | Métrica | Resultado |
 |---|---|
-| Historias planificadas |  |
+| Historias planificadas | 3 |
 | Historias completadas |  |
 | Porcentaje de cumplimiento |  |
 
