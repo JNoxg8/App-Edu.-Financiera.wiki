@@ -46,7 +46,7 @@
 |---|---|---|
 | [HU00](HU00) | Juan Pablo Garcia | |
 | [HU00](HU00) | Kevin Estupinan Sotelo |  |
-| [HU008](HU008) | Juan Sebastian Martinez |  |
+| [HU008](HU008) | Juan Sebastian Martinez | https://github.com/user-attachments/assets/9ddbea96-c61b-487e-bd57-4383fb7a1978 |
 
 > 
 
