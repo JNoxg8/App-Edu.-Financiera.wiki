@@ -10,15 +10,14 @@
 
 ## Objetivo del Sprint
 
-
+Terminar la integración de las metas de ahorro y avanzar en el control del gasto de Zenfi: que el usuario pueda definir su presupuesto mensual, consultar el historial de sus movimientos con filtros y ver un reporte mensual de sus gastos frente al presupuesto.
 
 ## Historias de Usuario Entregadas
 
 | Código | Nombre de la Historia | Estado | Responsable | Descripción del Entregable |
 |---|---|---|---|---|
-| HU00 | |  | Juan Pablo Garcia |  |
-| HU00 |  |  | Juan Pablo Garcia |  |
-| HU00 | |  | Kevin Estupinan Sotelo |  |
+| [HU011](HU011) | Presupuesto mensual | Completada ✓ | Juan Pablo Garcia | Backend en Quarkus y pantalla en Flutter para definir el presupuesto de un mes (actual o futuro, uno por mes) y consultar lo gastado, el porcentaje utilizado y lo disponible. Si el gasto supera el límite, se muestra como advertencia. |
+| [HU025](HU025) | Reporte mensual de gastos vs presupuesto | Completada ✓ | Kevin Estupinan Sotelo | Endpoint en Quarkus y sección en Flutter que compara los gastos del mes con el presupuesto (límite, total gastado, diferencia y porcentaje utilizado) y los desglosa por categoría. Funciona también en meses sin presupuesto o sin gastos. |
 | [HU003](HU003)| Crear meta de ahorro |Completada ✓| Juan Sebastian Martinez | Se completó el frontend en Flutter para la creación de metas de ahorro, permitiendo registrar la información de la meta e integrándose con el backend existente para guardar los datos. |
 | [HU008](HU008)| Historial de movimientos |Completada ✓| Juan Sebastian Martinez | Frontend desarrollado en Flutter para consultar y filtrar el historial de movimientos, integrado con los recursos existentes del backend. |
 
@@ -26,10 +25,14 @@
 
 ## Resumen de Avances Técnicos
 
-### Backend (Quarkus 3.39.4 – Java 25 – PostgreSQL)
+### Backend (Quarkus 3.39.4 – Java 21 – PostgreSQL)
 
 - Se revisaron los endpoints existentes para movimientos y categorías mediante IntelliJ y Swagger.
 - Se comprobó que el endpoint de consulta de movimientos respondiera correctamente.
+- **HU011:** nuevo módulo `presupuesto` con arquitectura hexagonal y los endpoints `POST /presupuestos` y `GET /presupuestos?mes=AAAA-MM`. El porcentaje utilizado se recalcula en cada consulta a partir de los gastos del mes, incluidos los abonos a deudas.
+- Restricción UNIQUE (usuario, año, mes) en la base de datos para impedir dos presupuestos para el mismo mes.
+- **HU025:** nuevo módulo `reporte` con el endpoint `GET /reportes/mensual?mes=AAAA-MM`. Reutiliza el resumen por categoría de movimientos (HU009) y el estado del presupuesto (HU011) con un único total gastado.
+- La suite completa del backend (142 pruebas unitarias, de servicio y de integración con H2) se ejecuta sin errores.
 
 
 
@@ -38,6 +41,9 @@
 - Integración del historial con los recursos existentes del backend.
 - Verificación del funcionamiento de la consulta y visualización de movimientos.
 - Comprobación del funcionamiento de la interfaz y los filtros contemplados en la historia de usuario.
+- **HU011:** pestaña Presupuesto con selector de mes, formulario y tarjeta de progreso que cambia a rojo cuando se excede el límite. Se actualiza sola al registrar movimientos o abonos.
+- **HU025:** sección "Gastos por categoría" con el monto, el porcentaje y el número de gastos de cada categoría, y mensajes para los meses sin presupuesto o sin gastos.
+- Pruebas de los servicios de presupuesto y reporte con MockClient (23 pruebas del frontend en total, sin errores).
 
 
 
@@ -45,8 +51,8 @@
 
 | **Historia de Usuario** | **Desarrollador** | **Demostración** |
 |---|---|---|
-| [HU00](HU00) | Juan Pablo Garcia | |
-| [HU00](HU00) | Kevin Estupinan Sotelo |  |
+| [HU011](HU011) | Juan Pablo Garcia | Pendiente |
+| [HU025](HU025) | Kevin Estupinan Sotelo | Pendiente |
 | [HU008](HU008) | Juan Sebastian Martinez | https://github.com/user-attachments/assets/9ddbea96-c61b-487e-bd57-4383fb7a1978 |
 
 > 
@@ -55,9 +61,9 @@
 
 | Métrica | Resultado |
 |---|---|
-| Historias planificadas | 3 |
-| Historias completadas |  |
-| Porcentaje de cumplimiento |  |
+| Historias planificadas | 4 |
+| Historias completadas | 4 |
+| Porcentaje de cumplimiento | 100% |
 
 ## Acciones para el Próximo Sprint
 
