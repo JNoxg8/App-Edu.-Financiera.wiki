@@ -4,8 +4,8 @@
 
 | Campo | Detalle |
 |---|---|
-| **Fecha** | 24/10/2026  |
-| **Hora** | 20:00 |
+| **Fecha** | 26/10/2026 |
+| **Hora** | 21:00 |
 | **Participantes** | Developers: Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez<br>Invitados: N.A. |
 
 ## ✅ Qué se hizo bien

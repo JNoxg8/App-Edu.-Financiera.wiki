@@ -25,7 +25,7 @@ El objetivo principal del Sprint 1 fue construir la base técnica de la aplicaci
 
 ## Resumen de Avances Técnicos
 
-### Backend (Quarkus 3.39.4 – Java 25 – PostgreSQL)
+### Backend (Quarkus 3.39.4 – Java 21 – PostgreSQL)
 
 - Configuración del proyecto: paquete `edu.ucentral.zenfi`, configuración en `application.yml` y credenciales en variables de entorno (`.env`).
 - Arquitectura hexagonal organizada por módulos (dominio, aplicación e infraestructura).
