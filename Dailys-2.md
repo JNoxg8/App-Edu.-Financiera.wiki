@@ -1,14 +1,25 @@
 # Daily's Sprint 2
 
-**Daily 4. Fecha: 26/10/2026 - Hora: 20:00 p.m.**
+**Daily 5. Fecha: 26/10/2026 - Hora: 20:00 p.m.**
 
 **Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
 
 | HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
-| [HU011](HU011) | Juan Pablo Garcia | Se completó la HU011: backend en Quarkus para definir y consultar el presupuesto de un mes, con lo gastado, el porcentaje utilizado, lo disponible y la advertencia cuando se excede el límite, y la pestaña Presupuesto en Flutter con selector de mes y formulario. Se agregaron pruebas unitarias, de servicio y de integración. | Ninguno. Se ajustó la configuración local (archivo .env y base de datos PostgreSQL) para ejecutar el backend. | Ejecutar las pruebas manuales en la aplicación, subir la rama y abrir el pull request hacia develop. |
-| [HU025](HU025) | Kevin Estupinan Sotelo | Se completó la HU025: endpoint GET /reportes/mensual que compara los gastos del mes con el presupuesto y los desglosa por categoría, y la sección "Gastos por categoría" en la pestaña Presupuesto de Flutter. Se agregaron pruebas unitarias, de servicio y de integración. | Ninguno | Subir la rama feature/HU025-ReporteMensual y abrir el pull request hacia develop después del de HU011. |
-| [HU008](HU008) | Juan Sebastian Martinez |  |  |  |
+| [HU011](HU011) | Juan Pablo Garcia | Se finalizó la HU011: pestaña Presupuesto en Flutter con selector de mes, formulario y advertencia cuando el gasto supera el límite, conectada con el backend. La suite del backend (142 pruebas) y las 23 pruebas de Flutter se ejecutan sin errores. | Ninguno. Se ajustó la configuración local (archivo .env y base de datos PostgreSQL) para ejecutar el backend. | Ejecutar las pruebas manuales en la aplicación, subir la rama feature/HU011-PresupuestoMensual, abrir el pull request hacia develop y grabar el video de demostración. |
+| [HU025](HU025) | Kevin Estupinan Sotelo | Se finalizó la HU025: endpoint GET /reportes/mensual, que compara los gastos del mes con el presupuesto y los desglosa por categoría, y la sección "Gastos por categoría" en la pestaña Presupuesto de Flutter. Se verificó su funcionamiento contra PostgreSQL. | Ninguno | Subir la rama feature/HU025-ReporteMensual, abrir el pull request hacia develop después del de HU011 y grabar el video de demostración. |
+| [HU008](HU008) | Juan Sebastian Martinez | Se revisó la configuración que necesita el backend para su despliegue: variables de entorno y conexión a la base de datos PostgreSQL. | Ninguno | Desplegar el backend en Vercel. |
+
+
+**Daily 4. Fecha: 24/10/2026 - Hora: 20:00 p.m.**
+
+**Asistentes - (Developers)** *Juan Pablo Garcia, Kevin Estupinan Sotelo, Juan Sebastian Martinez*
+
+| HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|:---:|:---|:---|:---|:---|
+| [HU011](HU011) | Juan Pablo Garcia | Se desarrolló el backend de la HU011: dominio, servicio y endpoints POST /presupuestos y GET /presupuestos para definir el presupuesto de un mes y consultar lo gastado, el porcentaje utilizado y lo disponible, con pruebas unitarias, de servicio y de integración. | Ninguno | Desarrollar la pestaña Presupuesto en Flutter y conectarla con el backend. |
+| [HU025](HU025) | Kevin Estupinan Sotelo | Se diseñó el endpoint del reporte mensual a partir del presupuesto de la HU011 y del resumen por categoría de movimientos (HU009). | El reporte depende de que la HU011 esté terminada. | Terminar el endpoint del reporte con sus pruebas y la sección "Gastos por categoría" en Flutter. |
+| [HU008](HU008) | Juan Sebastian Martinez | Se documentaron los avances de la HU003 y la HU008 en la Review del sprint. | Ninguno | Preparar el despliegue del backend en Vercel. |
 
 
 **Daily 3. Fecha: 21/10/2026 - Hora: 20:00 p.m.**
