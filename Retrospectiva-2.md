@@ -35,7 +35,7 @@
 | Desarrollador | Anotación |
 |---|---|
 | Juan Pablo Garcia | Los valores derivados, como el porcentaje del presupuesto utilizado, conviene calcularlos en cada consulta en lugar de guardarlos, para que siempre reflejen los movimientos actuales. |
-| Juan Pablo Garcia | En PowerShell los scripts de la carpeta actual se ejecutan anteponiendo .\ (por ejemplo, .\mvnw.cmd quarkus:dev). |
+| Juan Pablo Garcia |  |
 | Kevin Estupinan Sotelo | Un mes sin presupuesto no es un error para el reporte: el endpoint responde con los gastos por categoría y la aplicación decide qué mensaje mostrar. |
 | Kevin Estupinan Sotelo | Cuando una historia depende de otra, su rama puede crearse a partir de la rama de la historia de la que depende. |
 | Juan Sebastian Martinez | Antes de desarrollar un nuevo componente, es importante revisar el código existente para evitar duplicar funcionalidades. |
