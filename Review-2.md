@@ -51,8 +51,8 @@ Terminar la integración de las metas de ahorro y avanzar en el control del gast
 
 | **Historia de Usuario** | **Desarrollador** | **Demostración** |
 |---|---|---|
-| [HU011](HU011) | Juan Pablo Garcia | Pendiente |
-| [HU025](HU025) | Kevin Estupinan Sotelo | Pendiente |
+| [HU011](HU011) | Juan Pablo Garcia | https://drive.google.com/file/d/1N7qoi6Km0w-lKdk7tk_YbxaJ8e2IFZFd/view?usp=sharing |
+| [HU025](HU025) | Kevin Estupinan Sotelo | https://drive.google.com/file/d/1swIWeB4QCTX_fpApvKKVhBEdcZN7EPiF/view?usp=sharing |
 | [HU008](HU008) | Juan Sebastian Martinez | https://github.com/user-attachments/assets/9ddbea96-c61b-487e-bd57-4383fb7a1978 |
 
 > 
