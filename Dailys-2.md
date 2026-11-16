@@ -8,7 +8,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU011](HU011) | Juan Pablo Garcia | Se finalizó la HU011: pestaña Presupuesto en Flutter con selector de mes, formulario y advertencia cuando el gasto supera el límite, conectada con el backend. La suite del backend (142 pruebas) y las 23 pruebas de Flutter se ejecutan sin errores. | Ninguno. Se ajustó la configuración local (archivo .env y base de datos PostgreSQL) para ejecutar el backend. | Ejecutar las pruebas manuales en la aplicación, subir la rama feature/HU011-PresupuestoMensual, abrir el pull request hacia develop y grabar el video de demostración. |
 | [HU025](HU025) | Kevin Estupinan Sotelo | Se finalizó la HU025: endpoint GET /reportes/mensual, que compara los gastos del mes con el presupuesto y los desglosa por categoría, y la sección "Gastos por categoría" en la pestaña Presupuesto de Flutter. Se verificó su funcionamiento contra PostgreSQL. | Ninguno | Subir la rama feature/HU025-ReporteMensual, abrir el pull request hacia develop después del de HU011 y grabar el video de demostración. |
-| [HU008](HU008) | Juan Sebastian Martinez | Se revisó la configuración que necesita el backend para su despliegue: variables de entorno y conexión a la base de datos PostgreSQL. | Ninguno | Desplegar el backend en Vercel. |
+| [HU008](HU008) | Juan Sebastian Martinez | Se revisó la configuración que necesita el backend para su despliegue: variables de entorno y conexión a la base de datos PostgreSQL. | Ninguno | Desplegar el backend en Render. |
 
 
 **Daily 4. Fecha: 24/10/2026 - Hora: 20:00 p.m.**
@@ -19,7 +19,7 @@
 |:---:|:---|:---|:---|:---|
 | [HU011](HU011) | Juan Pablo Garcia | Se desarrolló el backend de la HU011: dominio, servicio y endpoints POST /presupuestos y GET /presupuestos para definir el presupuesto de un mes y consultar lo gastado, el porcentaje utilizado y lo disponible, con pruebas unitarias, de servicio y de integración. | Ninguno | Desarrollar la pestaña Presupuesto en Flutter y conectarla con el backend. |
 | [HU025](HU025) | Kevin Estupinan Sotelo | Se diseñó el endpoint del reporte mensual a partir del presupuesto de la HU011 y del resumen por categoría de movimientos (HU009). | El reporte depende de que la HU011 esté terminada. | Terminar el endpoint del reporte con sus pruebas y la sección "Gastos por categoría" en Flutter. |
-| [HU008](HU008) | Juan Sebastian Martinez | Se documentaron los avances de la HU003 y la HU008 en la Review del sprint. | Ninguno | Preparar el despliegue del backend en Vercel. |
+| [HU008](HU008) | Juan Sebastian Martinez | Se documentaron los avances de la HU003 y la HU008 en la Review del sprint. | Ninguno | Preparar el despliegue del backend en Render. |
 
 
 **Daily 3. Fecha: 21/10/2026 - Hora: 20:00 p.m.**

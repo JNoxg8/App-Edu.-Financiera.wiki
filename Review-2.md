@@ -55,8 +55,6 @@ Terminar la integración de las metas de ahorro y avanzar en el control del gast
 | [HU025](HU025) | Kevin Estupinan Sotelo | https://drive.google.com/file/d/1swIWeB4QCTX_fpApvKKVhBEdcZN7EPiF/view?usp=sharing |
 | [HU008](HU008) | Juan Sebastian Martinez | https://github.com/user-attachments/assets/9ddbea96-c61b-487e-bd57-4383fb7a1978 |
 
-> 
-
 ## Cumplimiento del Sprint
 
 | Métrica | Resultado |
@@ -67,3 +65,6 @@ Terminar la integración de las metas de ahorro y avanzar en el control del gast
 
 ## Acciones para el Próximo Sprint
 
+- Completar la gestión de movimientos, categorías, metas y deudas: modificar y eliminar (HU016 a HU019, HU021 a HU023) y el avance de las metas (HU004).
+- Construir el panel principal de estado financiero (HU015).
+- Desplegar el backend para que la aplicación funcione fuera de los equipos de desarrollo.

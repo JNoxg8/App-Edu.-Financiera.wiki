@@ -25,3 +25,4 @@
 | [HU023](HU023) | Eliminar deuda | S | Media | Juan Pablo Garcia |
 | [HU024](HU024) | Modificar presupuesto mensual | S | Baja | Kevin Estupinan Sotelo |
 | [HU025](HU025) | Reporte mensual de gastos vs presupuesto | S | Alta | Kevin Estupinan Sotelo |
+| [HU026](HU026) | Recordatorios de ahorro y notificaciones | M | Media | Juan Sebastian Martinez |
