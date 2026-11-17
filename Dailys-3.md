@@ -6,6 +6,7 @@
 
 | HU | Development  | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |:---:|:---|:---|:---|:---|
+| [HU027](HU027) | Juan Pablo Garcia | Se finalizó la HU027: cuentas con correo y contraseña, inicio y cierre de sesión, y cada usuario ve solo su información. La aplicación quedó desplegada para usarse desde el navegador o instalarse con el APK. | Ninguno | Grabar el video de demostración. |
 | [HU004](HU004) | Juan Pablo Garcia | Se finalizó la HU004. Además, cada aporte se registra ahora como un gasto en la categoría "Metas de ahorro", así que se descuenta del presupuesto y aparece en el reporte y en el panel. Se verificó de punta a punta contra PostgreSQL y en Render. | Ninguno | Grabar el video de demostración. |
 | [HU015](HU015) | Kevin Estupinan Sotelo | Se finalizó la HU015: pestaña Inicio con el balance general, el presupuesto del mes, la dona de gastos por categoría, las metas activas y las deudas pendientes, con gráficos circulares. | Ninguno | Grabar el video de demostración. |
 | [HU016](HU016) | Juan Sebastian Martinez | Se finalizó la HU016. El gasto de un abono o de un aporte solo permite cambiar la descripción, para no desincronizar la deuda o la meta. | Ninguno | Grabar el video de demostración. |

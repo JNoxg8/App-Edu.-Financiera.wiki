@@ -26,3 +26,4 @@
 | [HU024](HU024) | Modificar presupuesto mensual | S | Baja | Kevin Estupinan Sotelo |
 | [HU025](HU025) | Reporte mensual de gastos vs presupuesto | S | Alta | Kevin Estupinan Sotelo |
 | [HU026](HU026) | Recordatorios de ahorro y notificaciones | M | Media | Juan Sebastian Martinez |
+| [HU027](HU027) | Crear cuenta e iniciar sesión | M | Alta | Juan Pablo Garcia |

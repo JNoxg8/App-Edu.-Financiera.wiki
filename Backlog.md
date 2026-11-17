@@ -11,6 +11,7 @@ El backlog está ordenado por prioridad: primero las historias ya asignadas a un
 | [HU011](HU011) | Presupuesto mensual | S · 3 | Alta | | ✅ | | Juan Pablo Garcia |
 | [HU025](HU025) | Reporte mensual de gastos vs presupuesto | S · 3 | Alta | | ✅ | | Kevin Estupinan Sotelo |
 | [HU008](HU008) | Historial de movimientos | M · 5 | Media | | ✅ | | Juan Sebastian Martinez |
+| [HU027](HU027) | Crear cuenta e iniciar sesión | M · 5 | Alta | | | ✅ | Juan Pablo Garcia |
 | [HU004](HU004) | Visualizar progreso de metas | S · 3 | Alta | | | ✅ | Juan Pablo Garcia |
 | [HU015](HU015) | Panel principal de estado financiero | L · 8 | Alta | | | ✅ | Kevin Estupinan Sotelo |
 | [HU016](HU016) | Modificar movimiento | S · 3 | Media | | | ✅ | Juan Sebastian Martinez |

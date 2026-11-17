@@ -16,6 +16,7 @@ Completar la gestión de movimientos, categorías, metas de ahorro y deudas (mod
 
 | Código | Nombre de la Historia | Estado | Responsable | Descripción del Entregable |
 |---|---|---|---|---|
+| [HU027](HU027) | Crear cuenta e iniciar sesión | Completada ✓ | Juan Pablo Garcia | Registro e inicio de sesión con correo y contraseña (cifrada con BCrypt), sesión de 30 días y cierre desde el menú. Cada usuario solo ve y modifica su información; los datos de otro responden 404. |
 | [HU004](HU004) | Visualizar progreso de metas | Completada ✓ | Juan Pablo Garcia | Lista y detalle de metas con anillo de progreso y estado (Activa, Completada o Vencida). La meta queda vencida si pasa su fecha límite sin alcanzar el objetivo, y la fecha del aporte es obligatoria. Cada aporte se registra como gasto del mes. |
 | [HU015](HU015) | Panel principal de estado financiero | Completada ✓ | Kevin Estupinan Sotelo | Endpoint GET /panel y pestaña Inicio con el balance general, el presupuesto del mes, los gastos del mes por categoría, las metas activas y las deudas pendientes, con gráficos circulares. |
 | [HU016](HU016) | Modificar movimiento | Completada ✓ | Juan Sebastian Martinez | Formulario con los datos actuales y las mismas validaciones del registro. Los gastos de abonos y aportes solo permiten cambiar la descripción. |
@@ -31,6 +32,7 @@ Completar la gestión de movimientos, categorías, metas de ahorro y deudas (mod
 
 | Historia | En la aplicación (menú ☰) | En la API (Swagger) |
 |:---:|---|---|
+| [HU027](HU027) | Pantalla de acceso; ☰ → Cerrar sesión | POST /auth/registro, POST /auth/login, POST /auth/logout, GET /auth/yo |
 | [HU015](HU015) | Inicio | GET /panel |
 | [HU004](HU004) | Metas de ahorro → detalle de la meta | GET /metas-ahorro, POST /metas-ahorro/{id}/aportes |
 | [HU021](HU021) | Metas de ahorro → detalle → Eliminar meta | DELETE /metas-ahorro/{id} |
@@ -47,25 +49,32 @@ Completar la gestión de movimientos, categorías, metas de ahorro y deudas (mod
 
 ### Backend (Quarkus 3.39.4 – Java 21 – PostgreSQL)
 
+- **HU027:** nuevo módulo `autenticacion`. Las contraseñas se guardan con BCrypt y cada sesión es un token aleatorio, del que solo se guarda su huella (SHA-256). Un filtro identifica al usuario en cada petición; sin token la API responde 401.
+- Se eliminó el usuario fijo: deudas, movimientos, categorías, metas, aportes, recordatorios, notificaciones, presupuestos, reportes y panel trabajan con el usuario de la sesión, y un recurso de otro usuario responde 404.
 - **HU015:** nuevo módulo `panel` con arquitectura hexagonal. No repite cálculos: toma el resumen de movimientos (HU009), el presupuesto (HU011), las metas (HU004) y las deudas (HU007), con un único total de gastos del mes.
 - **Aportes como gasto:** el módulo de metas publica los eventos `AporteRegistrado` y `AporteEliminado`, y movimientos los anota como gastos en la nueva categoría predefinida "Metas de ahorro", igual que ya se hacía con los abonos a deudas. El monto inicial de una meta no cuenta como gasto.
 - **HU004:** la meta pasa a "vencida" si se cumple la fecha límite sin alcanzar el objetivo; el estado se recalcula en cada consulta.
 - **HU019:** los movimientos de una categoría eliminada se reasignan a "Otros" del mismo tipo.
 - **HU026:** los recordatorios pendientes se procesan a las 8:00 a. m., al arrancar el servidor y al consultar los avisos, para no depender de que el servidor esté encendido a esa hora.
 - Los errores por recursos inexistentes responden 404 (REC-404) en todos los módulos.
-- La suite completa del backend (189 pruebas unitarias, de servicio y de integración con H2) se ejecuta sin errores.
+- La suite completa del backend (202 pruebas unitarias, de servicio y de integración con H2, incluida una con dos usuarios que intentan ver los datos del otro) se ejecuta sin errores.
 
 ### Frontend (Flutter – Dart)
 
+- **HU027:** pantalla de acceso (iniciar sesión o crear cuenta), sesión guardada en el dispositivo y opción Cerrar sesión en el menú. Si la sesión vence, la app vuelve sola a la pantalla de acceso.
+- La aplicación usa el backend de Render; para desarrollo se puede compilar contra el backend local (`--dart-define=BACKEND=local`).
 - **Menú lateral (☰)** con los módulos agrupados en Resumen, Mis finanzas y Mi cuenta, en lugar de la barra inferior.
 - **Paleta de colores sobria:** azul marino y azul petróleo, fondo gris azulado, y verde o rojo solo para el significado del dinero.
 - **Gráficos circulares:** anillos para una proporción frente a un límite (presupuesto, metas, deudas) y dona para los gastos por categoría, con máximo cinco categorías más "Otras".
 - **HU015:** pestaña Inicio. **HU017, HU019 y HU023:** confirmaciones con la información que piden los criterios de aceptación.
 - Las pantallas se actualizan solas al registrar, modificar o eliminar movimientos, aportes, abonos, metas o deudas.
-- 40 pruebas del frontend sin errores.
+- 46 pruebas del frontend sin errores.
 
 ### Despliegue
 
+- **Aplicación web:** https://app-edu-financiera.onrender.com/zenfi/ — funciona en el navegador de cualquier celular, tablet o computador.
+- **APK para Android:** https://app-edu-financiera.onrender.com/zenfi/zenfi.apk
+- La versión web se publica dentro del mismo servicio del backend, así que hay una sola dirección.
 - Backend desplegado en Render con Docker y una base de datos PostgreSQL de Render: https://app-edu-financiera.onrender.com/zenfi/q/swagger-ui
 - Render vuelve a desplegar solo cada vez que se actualiza la rama `develop`.
 - Se fijó la zona horaria de Colombia, porque los servidores de Render usan UTC.
@@ -75,6 +84,7 @@ Completar la gestión de movimientos, categorías, metas de ahorro y deudas (mod
 
 | **Historia de Usuario** | **Desarrollador** | **Demostración** |
 |---|---|---|
+| [HU027](HU027) | Juan Pablo Garcia | Pendiente |
 | [HU004](HU004) | Juan Pablo Garcia | Pendiente |
 | [HU015](HU015) | Kevin Estupinan Sotelo | Pendiente |
 | [HU016](HU016) | Juan Sebastian Martinez | Pendiente |
@@ -90,14 +100,14 @@ Completar la gestión de movimientos, categorías, metas de ahorro y deudas (mod
 
 | Métrica | Resultado |
 |---|---|
-| Historias planificadas | 10 |
-| Historias completadas | 10 |
-| Puntos completados | 39 |
+| Historias planificadas | 11 |
+| Historias completadas | 11 |
+| Puntos completados | 44 |
 | Porcentaje de cumplimiento | 100% |
 
 ## Acciones para el Próximo Sprint
 
 - Desarrollar el catálogo de contenido educativo ([HU005](HU005)), base de las historias educativas [HU006](HU006), [HU014](HU014) y [HU002](HU002).
 - Modificar meta de ahorro ([HU020](HU020)) y modificar presupuesto mensual ([HU024](HU024)).
-- Conectar la aplicación de Flutter al backend desplegado en Render y subir el proyecto de Flutter al repositorio del equipo.
+- Subir el proyecto de Flutter al repositorio del equipo.
 - Grabar los videos de demostración del Sprint 3.

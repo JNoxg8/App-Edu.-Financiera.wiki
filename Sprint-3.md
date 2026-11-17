@@ -8,6 +8,7 @@ Completar la gestión de movimientos, categorías, metas de ahorro y deudas (mod
 
 | Código | Historia de Usuario | PHU* | Prioridad | Responsable | Estado |
 |:------:|---------------------|:----:|:---------:|-------------|:------:|
+| [HU027](HU027) | Crear cuenta e iniciar sesión | M · 5 | Alta | Juan Pablo Garcia | Finalizada |
 | [HU004](HU004) | Visualizar progreso de metas | S · 3 | Alta | Juan Pablo Garcia | Finalizada |
 | [HU015](HU015) | Panel principal de estado financiero | L · 8 | Alta | Kevin Estupinan Sotelo | Finalizada |
 | [HU016](HU016) | Modificar movimiento | S · 3 | Media | Juan Sebastian Martinez | Finalizada |
@@ -19,7 +20,7 @@ Completar la gestión de movimientos, categorías, metas de ahorro y deudas (mod
 | [HU018](HU018) | Modificar categoría personalizada | S · 3 | Baja | Kevin Estupinan Sotelo | Finalizada |
 | [HU019](HU019) | Eliminar categoría personalizada | S · 3 | Baja | Juan Sebastian Martinez | Finalizada |
 
-**Total del sprint:** 10 historias, 39 puntos.
+**Total del sprint:** 11 historias, 44 puntos.
 
 ## Dónde se ve reflejado en la aplicación
 
@@ -27,6 +28,7 @@ En la aplicación, los módulos se abren desde el **menú lateral (☰)**, arrib
 
 | Historia | Dónde verla | Qué se ve |
 |:---:|---|---|
+| [HU027](HU027) | Pantalla de **acceso** (al abrir la app sin sesión); ☰ → **Cerrar sesión** | Crear cuenta o iniciar sesión con correo y contraseña. Cada persona ve solo su información. |
 | [HU015](HU015) | ☰ → **Inicio** (primera pantalla al entrar) | Balance general con un anillo de "% gastado" de los ingresos, presupuesto del mes con su anillo, dona de gastos del mes por categoría, metas activas y deudas pendientes. Se actualiza solo. |
 | [HU004](HU004) | ☰ → **Metas de ahorro** → tocar una meta | Anillo de progreso y estado de la meta (Activa, Completada o Vencida). El aporte pide fecha y monto; una meta vencida o cumplida ya no recibe aportes. |
 | [HU021](HU021) | ☰ → **Metas de ahorro** → detalle → **Eliminar meta** | Confirmación que advierte que se eliminan los aportes. El presupuesto y el panel se actualizan. |
@@ -42,7 +44,8 @@ En la aplicación, los módulos se abren desde el **menú lateral (☰)**, arrib
 
 - **Los aportes a metas cuentan como gasto.** Igual que un abono a una deuda, cada aporte se registra como un gasto en la nueva categoría predefinida "Metas de ahorro". Por eso se descuenta del presupuesto ([HU011](HU011)), aparece en el reporte ([HU025](HU025)), en el panel ([HU015](HU015)) y en el historial de movimientos.
 - **Nuevo diseño visual:** menú lateral con los módulos agrupados, colores sobrios (azul marino y azul petróleo) y gráficos circulares en Inicio, Presupuesto, Metas y Deudas.
-- **Backend desplegado en Render:** https://app-edu-financiera.onrender.com/zenfi/q/swagger-ui. Se vuelve a desplegar solo cada vez que se actualiza la rama `develop`.
+- **Varios usuarios ([HU027](HU027)):** cada persona tiene su cuenta y la API solo le entrega su propia información; los datos de otro usuario responden como si no existieran.
+- **Aplicación desplegada:** se puede usar desde el navegador de cualquier dispositivo en https://app-edu-financiera.onrender.com/zenfi/ o instalar en Android con el APK de https://app-edu-financiera.onrender.com/zenfi/zenfi.apk. El backend y su documentación (Swagger) están en https://app-edu-financiera.onrender.com/zenfi/q/swagger-ui. Todo se vuelve a desplegar solo cada vez que se actualiza la rama `develop`.
 
 ---
 
