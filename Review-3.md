@@ -72,10 +72,10 @@ Completar la gestión de movimientos, categorías, metas de ahorro y deudas (mod
 
 ### Despliegue
 
-- **Aplicación web:** https://app-edu-financiera.onrender.com/zenfi/ — funciona en el navegador de cualquier celular, tablet o computador.
-- **APK para Android:** https://app-edu-financiera.onrender.com/zenfi/zenfi.apk
+- **Aplicación web:** https://zenfiapp.onrender.com/zenfi/ — funciona en el navegador de cualquier celular, tablet o computador.
+- **APK para Android:** https://zenfiapp.onrender.com/zenfi/zenfi.apk
 - La versión web se publica dentro del mismo servicio del backend, así que hay una sola dirección.
-- Backend desplegado en Render con Docker y una base de datos PostgreSQL de Render: https://app-edu-financiera.onrender.com/zenfi/q/swagger-ui
+- Backend desplegado en Render con Docker y una base de datos PostgreSQL de Render: https://zenfiapp.onrender.com/zenfi/q/swagger-ui
 - Render vuelve a desplegar solo cada vez que se actualiza la rama `develop`.
 - Se fijó la zona horaria de Colombia, porque los servidores de Render usan UTC.
 - En el plan gratuito, el servidor se apaga tras unos minutos sin uso; la primera petición después de eso tarda cerca de un minuto.

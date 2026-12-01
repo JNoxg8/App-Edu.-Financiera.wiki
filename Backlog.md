@@ -2,6 +2,8 @@
 
 El backlog está ordenado por prioridad: primero las historias ya asignadas a un sprint y luego las pendientes, de mayor a menor prioridad; las de la parte superior son las siguientes en desarrollarse. Las historias sin sprint asignado se planificarán al inicio de cada sprint.
 
+Desde el 01/12/2026 Juan Pablo Garcia continúa solo el desarrollo, así que las historias pendientes quedaron a su cargo. Las ya finalizadas conservan a su responsable original.
+
 | Código | Historia de Usuario | PHU* | Prioridad | Sprint 1 | Sprint 2 | Sprint 3 | Responsable |
 |:------:|---------------------|:----:|:---------:|:--------:|:--------:|:--------:|-------------|
 | [HU001](HU001) | Crear perfil | S · 3 | Alta | ✅ | | | Juan Pablo Garcia |
@@ -22,15 +24,15 @@ El backlog está ordenado por prioridad: primero las historias ya asignadas a un
 | [HU026](HU026) | Recordatorios de ahorro y notificaciones | M · 5 | Media | | | ✅ | Juan Sebastian Martinez |
 | [HU018](HU018) | Modificar categoría personalizada | S · 3 | Baja | | | ✅ | Kevin Estupinan Sotelo |
 | [HU019](HU019) | Eliminar categoría personalizada | S · 3 | Baja | | | ✅ | Juan Sebastian Martinez |
-| [HU005](HU005) | Catálogo de contenido educativo | M · 5 | Alta | | | | Kevin Estupinan Sotelo |
+| [HU005](HU005) | Catálogo de contenido educativo | M · 5 | Alta | | | | Juan Pablo Garcia |
 | [HU020](HU020) | Modificar meta de ahorro | S · 3 | Media | | | | Juan Pablo Garcia |
 | [HU014](HU014) | Cuestionario de evaluación por módulo | M · 5 | Media | | | | Juan Pablo Garcia |
-| [HU006](HU006) | Niveles progresivos de aprendizaje | M · 5 | Media | | | | Juan Sebastian Martinez |
-| [HU002](HU002) | Consultar progreso educativo | M · 5 | Media | | | | Kevin Estupinan Sotelo |
-| [HU012](HU012) | Recomendaciones financieras automáticas | M · 5 | Media | | | | Kevin Estupinan Sotelo |
-| [HU010](HU010) | Calculadoras financieras | L · 8 | Media | | | | Juan Sebastian Martinez |
-| [HU013](HU013) | Consultar y actualizar perfil | S · 3 | Baja | | | | Juan Sebastian Martinez |
-| [HU024](HU024) | Modificar presupuesto mensual | S · 3 | Baja | | | | Kevin Estupinan Sotelo |
+| [HU006](HU006) | Niveles progresivos de aprendizaje | M · 5 | Media | | | | Juan Pablo Garcia |
+| [HU002](HU002) | Consultar progreso educativo | M · 5 | Media | | | | Juan Pablo Garcia |
+| [HU012](HU012) | Recomendaciones financieras automáticas | M · 5 | Media | | | | Juan Pablo Garcia |
+| [HU010](HU010) | Calculadoras financieras | L · 8 | Media | | | | Juan Pablo Garcia |
+| [HU013](HU013) | Consultar y actualizar perfil | S · 3 | Baja | | | | Juan Pablo Garcia |
+| [HU024](HU024) | Modificar presupuesto mensual | S · 3 | Baja | | | | Juan Pablo Garcia |
 
 ---
 

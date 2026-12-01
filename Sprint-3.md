@@ -45,7 +45,7 @@ En la aplicación, los módulos se abren desde el **menú lateral (☰)**, arrib
 - **Los aportes a metas cuentan como gasto.** Igual que un abono a una deuda, cada aporte se registra como un gasto en la nueva categoría predefinida "Metas de ahorro". Por eso se descuenta del presupuesto ([HU011](HU011)), aparece en el reporte ([HU025](HU025)), en el panel ([HU015](HU015)) y en el historial de movimientos.
 - **Nuevo diseño visual:** menú lateral con los módulos agrupados, colores sobrios (azul marino y azul petróleo) y gráficos circulares en Inicio, Presupuesto, Metas y Deudas.
 - **Varios usuarios ([HU027](HU027)):** cada persona tiene su cuenta y la API solo le entrega su propia información; los datos de otro usuario responden como si no existieran.
-- **Aplicación desplegada:** se puede usar desde el navegador de cualquier dispositivo en https://app-edu-financiera.onrender.com/zenfi/ o instalar en Android con el APK de https://app-edu-financiera.onrender.com/zenfi/zenfi.apk. El backend y su documentación (Swagger) están en https://app-edu-financiera.onrender.com/zenfi/q/swagger-ui. Todo se vuelve a desplegar solo cada vez que se actualiza la rama `develop`.
+- **Aplicación desplegada:** se puede usar desde el navegador de cualquier dispositivo en https://zenfiapp.onrender.com/zenfi/ o instalar en Android con el APK de https://zenfiapp.onrender.com/zenfi/zenfi.apk. El backend y su documentación (Swagger) están en https://zenfiapp.onrender.com/zenfi/q/swagger-ui. Todo se vuelve a desplegar solo cada vez que se actualiza la rama `develop`.
 
 ---
 
